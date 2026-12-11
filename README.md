@@ -6,6 +6,8 @@
 
 Entry for the make.fun bounty [Boost make.fun's newest posts on X](https://make.fun/bounty/boost-x-daily-20261211-2000): four quote posts on X from @HomuraDahaka, each quoting a different @makefunai post from the bounty pool, each in its own words, carrying make.fun or @makefunai plus the play code, with each target post liked from the same account.
 
+Play code for this round: `makefun-shipyard-thistle-bookcase`.
+
 ## The posts
 
 `POSTS.json` at the repository root names the four posts, in this order:
