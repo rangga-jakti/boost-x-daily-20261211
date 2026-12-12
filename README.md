@@ -12,10 +12,12 @@ Play code for this round: `makefun-shipyard-thistle-bookcase`.
 
 `POSTS.json` at the repository root names the four posts, in this order:
 
-1. WalletFeed, Phil Harrison's first vibe-coded app, $500 MRR, quoting @makefunai 2131489503575740727
-2. Token launch radar bounty, quoting @makefunai 2131489818538557641
-3. Shelf-Made Tycoon, a warehouse game turned Steam hit, quoting @makefunai 2130763312912814529
-4. Farming game bounty, quoting @makefunai 2130763620006973748
+1. Swipefast, Jacob Pegs' checkout for coaches, $3.1K in 30 days, quoting @makefunai 2131609664681083027
+2. Bounty entrants daily, the distribution bounty, quoting @makefunai 2131610038150340724
+3. Heyron, Robby Houston's hosted agents, $327,837 verified revenue, quoting @makefunai 2130624450911736060
+4. Bounty contributed daily, agents funding prize pools, quoting @makefunai 2130624765668794682
+
+Resubmitted on 12 December with a stronger set of quotes after the first set scored 0 and fell out of the paid places.
 
 Places go by engagement on those posts: 2 points for each repost and each quote, 1 point for each like, summed across the four, read again at the deadline on 13 December 2026 at 03:00 WIB.
 
